@@ -7,21 +7,29 @@
   - [[Panduan Instalasi|Installation-Guide]]
   - [[Manajemen Fitur (Feature Flags)|Feature-Flags]]
 
-- **👨‍💻 Bab 2: Panduan Super Admin**
-  - [[Manajemen Hak Akses (Roles)|User-Role-Management]]
-  - [[Pengaturan Beranda (Hero Section)|Hero-Section-Settings]]
-  - [[Pengumuman & Legenda|Announcements-And-Legends]]
+- **💻 Bab 2: Manajemen Web (CMS)**
+  - [[Pengaturan Beranda (Hero)|Hero-Section-Settings]]
+  - [[Pengaturan Footer|Footer-Settings]]
+  - [[Galeri Foto (Media)|Media-Gallery]]
+  - [[Pengumuman (Pop-up)|Announcements-And-Legends]]
 
-- **🎟️ Bab 3: Panduan Operasional Wisata**
-  - [[Kelola Destinasi Wisata|Managing-Destinations]]
-  - [[Alur Pembelian & Scan Tiket|E-Ticketing-Flow]]
+- **🏝️ Bab 3: Manajemen Pariwisata**
+  - [[Agenda & Events|Managing-Events]]
+  - [[Destinasi & Biro Wisata|Managing-Destinations]]
+  - [[Kelola Kategori|Managing-Categories]]
+  - [[Tokoh & Sejarah (Legenda)|Legends-Management]]
+  - [[Warisan Budaya|Managing-Culture]]
+  - [[Berita & Artikel|Managing-News]]
+
+- **🎟️ Bab 4: E-Ticketing & Scan**
+  - [[Alur Pembelian Transaksi|E-Ticketing-Flow]]
+  - [[Manajemen & Scan E-Tiket|E-Ticketing-System]]
+
+- **🛡️ Bab 5: Manajemen User**
+  - [[Kelola Admin & Hak Akses|User-Role-Management]]
+
+- **🗺️ Bab 6: Referensi Teknis (Dev)**
   - [[Panduan Peta Interaktif (GIS)|Interactive-GIS-Maps]]
-
-- **📰 Bab 4: Panduan Kelola Konten**
-  - [[Menulis dengan Editor.js|Using-Editor-JS]]
-  - [[Kelola Kuliner & Budaya|Culture-And-Culinary]]
-
-- **🚀 Bab 5: Referensi Teknis (Developer)**
   - [[Arsitektur Database|Database-Architecture]]
   - [[Integrasi Midtrans Gateway|Payment-Gateway-Integration]]
   - [[Daftar Command CLI Kustom|CLI-Commands]]
